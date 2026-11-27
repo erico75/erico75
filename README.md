@@ -32,7 +32,7 @@ I study Computer Science at Instituto Mauá de Tecnologia (2025–2028).
 * **Fundamentos de Redes** — IMT (Instituto Mauá de Tecnologia) | Cisco Networking Academy  
 
   * Completed: November 2026
-
+  * Duration: 70 hours
 
 
 ### Certifications: Cybersecurity
